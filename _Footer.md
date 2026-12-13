@@ -1,0 +1,1 @@
+[Репозиторий](https://github.com/shisui1511/xkeen-control-panel) · [Релизы](https://github.com/shisui1511/xkeen-control-panel/releases) · [Обсуждения](https://github.com/shisui1511/xkeen-control-panel/discussions) · [Issues](https://github.com/shisui1511/xkeen-control-panel/issues) · [Безопасность](https://github.com/shisui1511/xkeen-control-panel/blob/main/SECURITY.md)
